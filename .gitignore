@@ -1,0 +1,8 @@
+# Google kimlik bilgileri - ASLA commit edilmemeli
+credentials.json
+token.json
+*service-account*.json
+client_secret*.json
+
+.venv/
+__pycache__/
